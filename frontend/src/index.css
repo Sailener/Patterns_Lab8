@@ -1,0 +1,37 @@
+CSS
+
+body { background-color: #1e1e1e; color: #eaeaea; font-family: 'Segoe UI', monospace; padding: 20px; margin: 0; }
+.app-shell { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+h1 { text-align: center; color: #ff5252; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #888; margin-top: 0; margin-bottom: 20px; font-size: 0.9em; }
+
+.role-selector { display: flex; gap: 10px; margin-bottom: 20px; }
+.role-selector button { flex: 1; padding: 12px; border: 1px solid #444; background: #2b2b2b; color: white; cursor: pointer; border-radius: 4px; font-weight: bold; transition: 0.2s; }
+.role-selector button.active { background: #d32f2f; border-color: #ff5252; box-shadow: inset 0 2px 5px rgba(0,0,0,0.3); }
+.role-selector button:hover:not(.active) { background: #383838; }
+
+.module-card { background-color: #2b2b2b; padding: 20px; border-radius: 8px; border-top: 4px solid #d32f2f; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+h2, h3 { margin-top: 0; color: #ff5252; border-bottom: 1px solid #444; padding-bottom: 8px; font-size: 1.2em; }
+
+.control-row { display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; }
+input, select { padding: 10px; background-color: #1a1a1a; border: 1px solid #444; color: #fff; border-radius: 4px; font-size: 1em; outline: none; }
+input:focus, select:focus { border-color: #ff5252; }
+
+.cmd-btn { padding: 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; background-color: #d32f2f; color: white; font-size: 1em; transition: 0.2s; }
+.cmd-btn:hover { background: #b71c1c; }
+
+.table-container { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { background-color: #1a1a1a; color: #ff5252; padding: 12px; text-align: left; }
+td { padding: 12px; border-bottom: 1px solid #444; }
+
+.action-buttons { display: flex; gap: 5px; }
+.action-btn { padding: 6px 10px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 0.85em; }
+.action-btn.warn { background: #ff9800; color: #000; }
+.action-btn.warn:hover { background: #e68a00; }
+.action-btn.del { background: #d32f2f; color: #fff; }
+.action-btn.del:hover { background: #b71c1c; }
+
+.monitor-box { background-color: #111; padding: 15px; border-left: 4px solid #ff5252; font-family: 'Consolas', monospace; color: #00ff41; border-radius: 4px; margin-top: 15px; white-space: pre-wrap; }
+.error-text { color: #ff5252; font-weight: bold; margin-top: 10px; }
+.log-section { margin-top: 10px; }
